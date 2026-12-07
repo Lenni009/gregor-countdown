@@ -19,7 +19,7 @@
   "dependencies": {
     "@picocss/pico": "^2.1.1",
     "@vitejs/plugin-vue": "^6.1.1",
-    "@vueuse/core": "^15.0.0",
+    "@vueuse/core": "^15.1.0",
     "js-confetti": "^0.13.1",
     "vue-tsc": "^3.3.14"
   }
